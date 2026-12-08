@@ -19,12 +19,17 @@
 
 ## <👨‍💻 About Me>
 
-My name is **Omkar Kulkarni** and I am a junior pursuing my Bachelor's in Artificial Intelligence & Data Science from India 🎓 &nbsp;&nbsp;I am a **DevOps & Cloud Enthusiast** & also passionate about **Open Source**💻. I am a Linux Foundation Scholar 2022 (LiFT 2022) among the top 50 people around the world in **Open-Source Newbie category**. I believe Learning in public and I like to meet awesome people around the globe.
+Hi, I'm **Omkar Kulkarni** from India 🇮🇳
 
+I'm a **DevOps & QA Engineer and Cloud-Native enthusiast** passionate about Kubernetes, DevOps, and Open Source.
 
-	
-### As a Student, I passed the CKA - Certified Kubernetes Administrator exam with very good marks.
+🏅 **Certified Kubernetes Administrator (CKA)**  
+🌍 **Linux Foundation LiFT Scholar 2022** — Recognized among the Top 50 globally in the Open Source Newbie category.  
+💻 Curious about CNCF and open-source projects.
 
+I believe in **learning in public, contributing to open source, and growing through collaboration**.
+
+**Interests:** Kubernetes • Containers • Golang • Linux • Cloud Native • DevOps
 <h1 align = "center"> 
  
 ![cka-certified-kubernetes-administrator](https://github.com/Omkar0114/Omkar0114/assets/88308267/fb040c97-84a6-4cc9-8edc-f077d33c7ca7)
